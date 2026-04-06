@@ -1,0 +1,102 @@
+button {
+  margin: 40px 80px;
+  padding: 8px 32px;
+  background-color: var(--elements);
+  border: none;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px var(--shadow);
+  color: var(--text);
+  font-size: 0.875rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+button:hover {
+  box-shadow: 0 2px 12px var(--shadow);
+}
+
+.detail {
+  display: flex;
+  align-items: center;
+  gap: 120px;
+  padding: 0 80px 80px;
+}
+
+.flag {
+  width: 560px;
+  max-width: 50%;
+  object-fit: cover;
+  box-shadow: 0 4px 16px var(--shadow);
+}
+
+.info {
+  flex: 1;
+}
+
+.info h2 {
+  font-size: 1.75rem;
+  font-weight: 800;
+  margin-bottom: 24px;
+}
+
+.columns {
+  display: flex;
+  gap: 80px;
+  margin-bottom: 48px;
+}
+
+.column p {
+  font-size: 0.875rem;
+  margin-bottom: 10px;
+}
+
+.borders {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.borders p {
+  font-weight: 600;
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+
+.border-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.border-link {
+  padding: 4px 20px;
+  background-color: var(--elements);
+  box-shadow: 0 2px 8px var(--shadow);
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 768px) {
+  button {
+    margin: 24px 16px;
+  }
+
+  .detail {
+    flex-direction: column;
+    padding: 0 16px 40px;
+    gap: 40px;
+  }
+
+  .flag {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .columns {
+    flex-direction: column;
+    gap: 16px;
+  }
+}

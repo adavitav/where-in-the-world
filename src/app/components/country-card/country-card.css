@@ -1,0 +1,36 @@
+a {
+  display: block;
+  background-color: var(--elements);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px var(--shadow);
+  transition: transform 0.2s;
+  cursor: pointer;
+}
+
+a:hover {
+  transform: translateY(-4px);
+}
+
+img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+}
+
+div {
+  padding: 24px;
+}
+
+h3 {
+  font-size: 1rem;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+p {
+  font-size: 0.875rem;
+  margin-bottom: 6px;
+  color: var(--text);
+}

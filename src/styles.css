@@ -1,1 +1,33 @@
-/* You can add global styles to this file, and also import other style files */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #fafafa;
+  --elements: #ffffff;
+  --text: #111517;
+  --input-color: #858585;
+  --shadow: rgba(0, 0, 0, 0.1);
+}
+
+body.dark-theme {
+  --bg: #202c37;
+  --elements: #2b3844;
+  --text: #ffffff;
+  --input-color: #ffffff;
+  --shadow: rgba(0, 0, 0, 0.3);
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'Nunito Sans', sans-serif;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}

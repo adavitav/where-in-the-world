@@ -1,0 +1,33 @@
+@if (country) {
+	<button (click)="goBack()">← Back</button>
+	<div class="detail">
+		<img [src]="country.flags.svg" [alt]="country.name.common + ' flag'" class="flag" />
+		<div class="info">
+			<h2>{{ country.name.common }}</h2>
+			<div class="columns">
+				<div class="column">
+					<p><strong>Native Name:</strong> {{ getNativeName() }}</p>
+					<p><strong>Population:</strong> {{ country.population | number }}</p>
+					<p><strong>Region:</strong> {{ country.region }}</p>
+					<p><strong>Sub Region:</strong> {{ country.subregion }}</p>
+					<p><strong>Capital:</strong> {{ country.capital[0] }}</p>
+				</div>
+				<div class="column">
+					<p><strong>Top Level Domain:</strong> {{ country.tld[0] }}</p>
+					<p><strong>Currencies:</strong> {{ getCurrencies() }}</p>
+					<p><strong>Languages:</strong> {{ getLanguages() }}</p>
+				</div>
+			</div>
+			@if (country.borders?.length) {
+				<div class="borders">
+					<p><strong>Border Countries:</strong></p>
+					<div class="border-list">
+						@for (border of country.borders; track border) {
+							<a [routerLink]="['/country', border]" class="border-link">{{ border }}</a>
+						}
+					</div>
+				</div>
+			}
+		</div>
+	</div>
+}

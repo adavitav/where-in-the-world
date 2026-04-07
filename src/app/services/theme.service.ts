@@ -9,25 +9,17 @@ export class ThemeService {
 	isDarkMode = false;
 	
 	constructor() {
-		if (isPlatformBrowser(this.platformId)) {
-			this.isDarkMode = localStorage.getItem('theme') === 'dark';
-		}
+		this.isDarkMode = localStorage.getItem('theme') === 'dark';
 		this.applyTheme();
 	}
 
 	toggle() {
 		this.isDarkMode = !this.isDarkMode;
-		if (isPlatformBrowser(this.platformId)) {
-			localStorage.setItem('theme', this.isDarkMode ? 'dark' : 'light');
-		}
+		localStorage.setItem('theme', this.isDarkMode ? 'dark' : 'light');
 		this.applyTheme();
 	}
 
 	private applyTheme() {
-		if (isPlatformBrowser(this.platformId)) {
-			document.body.classList.toggle('dark-theme', this.isDarkMode);
-		}
+		document.body.classList.toggle('dark-theme', this.isDarkMode);
 	}
 }
-
-

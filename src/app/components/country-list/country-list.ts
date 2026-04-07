@@ -43,13 +43,13 @@ export class CountryListComponent implements OnInit {
 		this.countryService.getByRegion(this.selectedRegion).subscribe(data => {
 			this.allCountries = data;
 			this.applyFilters();
-			this.cdr.detectChanges();
 		});
 	}
 
 	private applyFilters() {
 		const q = this.searchQuery.toLowerCase();
 		this.displayedCountries = this.allCountries.filter(c => c.name.common.toLowerCase().includes(q));
+		this.cdr.detectChanges();
 	}
 }
 
